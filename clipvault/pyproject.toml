@@ -1,0 +1,16 @@
+[project]
+name = "clipvault"
+version = "1.0.0"
+description = "Permanent clipboard history for Windows - text and images"
+requires-python = ">=3.9"
+dependencies = ["Pillow>=10.0.0", "pystray>=0.19.5"]
+
+[project.scripts]
+clipvault = "clipvault.cli:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.setuptools.packages.find]
+include = ["clipvault*"]
